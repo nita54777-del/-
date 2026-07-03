@@ -118,7 +118,7 @@ small.hint{color:var(--muted);font-size:12.5px;}
 // ===================================================================
 //  ★★★ 承辦人設定：與「變更手續費」共用同一個 Web App 網址 ★★★
 //  （同一個 Apps Script 專案部署，重新部署「新版本」後網址不變）
-var WEB_APP_URL = "https://script.google.com/macros/s/AKfycby-rLuS9pUEkV69xM_2O4g9UB-YeavUg7Ed-HO97rk5aykRxDkmLwUhl5_StpcEg6V3/exec";
+var WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzZB62IZwtMkor1CtaArQWgnx8W8zzyhEMIN3A9VUYhVZpwFm5aiDpoTE0u0zX2NhAg/exec";
 // ⚠️ 若你重新建立部署（而非更新版本），請換成新的 /exec 網址。
 // ===================================================================
 
